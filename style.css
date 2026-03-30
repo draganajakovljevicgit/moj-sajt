@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  margin-top: 150px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.btn {
+  background: #22c55e;
+  padding: 15px 25px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
